@@ -36,6 +36,25 @@
 					</Controls>
 				</Control>
 
+				<!-- Opens this addon's settings (LibAddonMenu): the cog the chat window uses for its own
+				     options, at the right edge on the height of the veterancy bar. Hidden without
+				     LibAddonMenu. -->
+				<Button name="$(parent)OpenSettings" mouseOverBlendMode="ADD" inherits="ZO_ButtonBehaviorClickSound">
+					<Dimensions x="32" y="32"/>
+					<Anchor point="RIGHT" relativeTo="$(parent)" relativePoint="TOPRIGHT" offsetY="-33"/>
+					<Textures normal="EsoUI/Art/ChatWindow/chat_options_up.dds" pressed="EsoUI/Art/ChatWindow/chat_options_down.dds" mouseOver="EsoUI/Art/ChatWindow/chat_options_over.dds"/>
+					<OnMouseEnter>
+						InitializeTooltip(InformationTooltip, self, BOTTOM, 0, -5)
+						SetTooltipText(InformationTooltip, GetString(SI_GAME_MENU_SETTINGS))
+					</OnMouseEnter>
+					<OnMouseExit>
+						ClearTooltip(InformationTooltip)
+					</OnMouseExit>
+					<OnClicked>
+						SchrodisBattlegroundTools.openSettings()
+					</OnClicked>
+				</Button>
+
 				<!-- Caption for the checklist below it, right after the veterancy bar. -->
 				<Label name="$(parent)Hint" font="ZoFontWinH4" wrapMode="ELLIPSIS" color="INTERFACE_COLOR_TYPE_TEXT_COLORS:INTERFACE_TEXT_COLOR_NORMAL" text="Select battleground queues you would like to join at once:">
 					<Dimensions x="500"/>

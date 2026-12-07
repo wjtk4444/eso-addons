@@ -1,3 +1,25 @@
+Version 2.2.0
+-------------
+- New option (on by default): the bank's Withdraw / Deposit Currency window opens on Tel Var
+  Stones in Imperial City (sewers included), Alliance Points in Cyrodiil and gold everywhere
+  else. The game itself remembers the last picked currency only until the next reload.
+- The solo bonus line under the queue list (more AP and XP for joining a Group queue alone) is
+  gone: it only ever applied to Group queues.
+- Event queues (every queue that isn't Competitive or Standard, e.g. weekly formats and holiday
+  queues) get their own color, purple by default (setting: Event queue color). "Weekly" and
+  "Weekend" are no longer colored like Standard.
+- Scoreboard: damage done, healing done and damage taken in three columns after Assists, the
+  game's own Damage and Heals columns and, in place of its flags column, damage taken (with its
+  own color setting). Damage and healing used to sit as a pair next to the score.
+- Scoreboard: new Max Health ("HP") column left of the names (option, off by default, with its
+  own color). Your team's is always current; an enemy's only refreshes while they're under your
+  reticle and shows the last value seen (dimmed) until then.
+- Column header icons are tinted like their numbers; every column header (K, D, A included)
+  shows its full name on hover, and hovering a player's row shows the exact numbers.
+- Settings cog on the queue panel, right of the veterancy bar.
+- Quick queue buttons are centered over Join Queue / View Veterancy, also when a long queue name
+  makes a button wider (it used to shift the whole row).
+
 Version 2.1.0
 -------------
 - New option (on by default): the Veterancy screen opens on the first unclaimed reward (or the

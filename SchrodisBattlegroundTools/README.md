@@ -12,8 +12,9 @@ Better Scoreboard isn't needed. Disable it, as well as BetterBetterScoreboard an
 
 ![Scoreboard in a 6v6v6 match](../_screenshots/SchrodisBattlegroundTools/SchrodisBattlegroundTools-scoreboard.png)
 
-- **Damage and healing** next to each player's score, plus **class icons**.
-- The game's own Damage, Heals and flag columns (added in 12.1.5) are hidden again, and the window keeps its narrower width.
+- **Damage done, healing done and damage taken** for every player, in the game's own columns after Assists (damage taken in place of the game's flags column), plus **class icons**.
+- **Max Health** (option, off by default), in an "HP" column left of the names: your team's is always current; an enemy's only refreshes while they're under your reticle, and until then shows the last value seen (dimmed).
+- Column icons tinted like their numbers, with a shield for damage taken. Hover a column header (K, D and A included) for its full name, or a player's row for the exact numbers.
 - **Big lobbies fit without a scrollbar** (9v9, 6v6v6, 8v8). The list grows with your screen height, and if that's still not enough, rows are packed closer together.
 - **One name per row**, chosen by the setting below (by default, the game's own "Prefer character names" setting).
 
@@ -26,7 +27,7 @@ A multi-queue panel in the Group & Activity Finder. By default it **replaces the
 - **Queue several battleground types at once** with checkboxes. Your selection is remembered between sessions. The list updates by itself when a queue unlocks or a weekly event starts or ends.
 - **Quick buttons** such as *4v4 Competitive* or *Big Team Battles* above Join Queue: one click selects the solo and group versions of that queue and joins.
 - Your **battleground rank** and XP bar, as on the Battlegrounds screen.
-- **Bonus rewards** under the list: whether today's daily bonus reward is still available (it's shared by all battlegrounds, not tied to one queue), what the reward is, and the solo bonus for joining a Group queue alone.
+- **Bonus rewards** under the list: whether today's daily bonus reward is still available (it's shared by all battlegrounds, not tied to one queue) and what the reward is.
 - **Auto requeue** *(off by default, resets on every reload)*: click the "Auto requeue: On/Off" line above the Finder's "Status" to switch it. If you decline a ready check, you are queued again for the same battlegrounds once the cooldown is over. A ready check that times out, or leaving the queue yourself, never requeues you.
 - **Cooldown timer**. After declining or missing a ready check, the Finder's "Status: Queued" text shows how long until you're allowed to queue again, and the Join Queue button stays disabled until then.
 - **Time in queue on the HUD**: the game's activity tracker shows e.g. *Queued for 10:45*.
@@ -41,9 +42,13 @@ If you prefer the game's own Battlegrounds screen (turn off *Replace the Battleg
 
 The Veterancy screen opens on the page with your **first unclaimed reward** (or the next rank to earn) instead of ranks 1-10, and on the last page once everything is claimed. Can be turned off.
 
+## Bank currency
+
+The bank's **Withdraw / Deposit Currency** window opens on the currency for the zone you're in: **Tel Var Stones** in Imperial City (sewers included), **Alliance Points** in Cyrodiil, **gold** everywhere else. The game itself remembers the currency you picked last only until the next reload, then it's back to gold. Keyboard UI. Can be turned off.
+
 ## Settings
 
-*Settings → Addons → Schrodi's Battleground Tools* or `/sbt` (needs LibAddonMenu-2.0; without it everything runs with the defaults)
+*Settings → Addons → Schrodi's Battleground Tools*, `/sbt` or the cog next to the veterancy bar on the queue panel (needs LibAddonMenu-2.0; without it everything runs with the defaults)
 
 - **Player name display:** game setting, @account, character name, or both, in either order.
 - **Replace the Battlegrounds panel** (on). Takes effect after a reload.
@@ -51,7 +56,9 @@ The Veterancy screen opens on the page with your **first unclaimed reward** (or 
 - **Remember last battleground mode in vanilla finder** (on).
 - **Show quick queue buttons** (on).
 - **Veterancy: open on the first unclaimed reward** (on).
-- Colors for Competitive and Standard queues and for damage and healing numbers.
+- **Bank: currency for the zone you're in** (on).
+- **Scoreboard: Max Health column** (off).
+- Colors for Competitive, Standard and event queues (purple: every other queue, e.g. weekly formats) and for the damage, healing, damage taken and max health numbers.
 
 All settings are account-wide and apply immediately, except replacing the Battlegrounds panel.
 
