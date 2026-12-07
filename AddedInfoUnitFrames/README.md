@@ -6,6 +6,7 @@ More from the game's own group frames (the vanilla UI, no replacement frames):
 - **Large frames for groups of up to 12.** The game switches to small raid frames above 4 players; here groups of up to 12 keep the large group frames. With **Small Group As Grid** on, they are laid out in 4 rows × 3 columns and sorted by role: tanks, healers, damage dealers, then players without a role. Good for three 4-player groups in a trial or a PvP group.
 - **Class icon and CP after the name** (option, off by default): `John Doe <class icon> 1234`, or the level below 50.
 - **No overland difficulty icon after names** (option, on by default).
+- **No target marker in front of names** (option, on by default).
 - **Resurrection status** (option): "Being Ressed..." or "Pending..." instead of just "Dead".
 
 ![Group frames in the role-sorted grid](../_screenshots/AddedInfoUnitFrames/AddedInfoUnitFrames.png)
@@ -29,7 +30,7 @@ Fork of [Added Info - Unit Frames](https://www.esoui.com/downloads/info2771-Adde
 - the frame block no longer jumps on group changes and zone loads (the game stretched its anchor to 12 rows, and the anchor is kept on screen);
 - one frame not being created yet no longer stops the whole layout;
 - the resurrection status also works in groups of 5 to 12;
-- the class icon / CP and difficulty icon options;
+- the class icon / CP, difficulty icon and target marker options;
 - the rainbow preset's ("F-ing RGB") 100 ms timer only runs while a role uses that preset;
 - companion frames off.
 

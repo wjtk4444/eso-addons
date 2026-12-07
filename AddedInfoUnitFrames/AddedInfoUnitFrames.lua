@@ -1,6 +1,6 @@
 AIUF = AIUF or {}
 AIUF.name = "AddedInfoUnitFrames"
-AIUF.version = "1.4.0"
+AIUF.version = "1.5.0"
 
 AIUF.AUTOCOLORAMOUNT = 0.25
 
@@ -24,6 +24,7 @@ AIUF.defaults = {
     smallGroupGrid = false,
     showClassAndCP = false,
     hideDifficultyIcon = true,
+    hideTargetMarker = true,
 }
 
 AIUF.accountWideDefaults = {
@@ -188,6 +189,21 @@ local function StripDifficultyIcon(nameLabel)
     end
 end
 
+-- The game puts a group member's target marker in front of the name ("|t...TargetMarkers...|t").
+local AIUF_TARGET_MARKER_PATTERN = "|t[^|]*TargetMarkers[^|]*|t"
+
+-- Group and raid frames alike: any frame showing a group member.
+local function StripTargetMarker(unitFrame)
+    if not (unitFrame and unitFrame.nameLabel and unitFrame.unitTag and ZO_Group_IsGroupUnitTag(unitFrame.unitTag)) then return end
+    local nameText = unitFrame.nameLabel:GetText()
+    if nameText and nameText ~= "" then
+        local stripped, count = zo_strgsub(nameText, AIUF_TARGET_MARKER_PATTERN, "")
+        if count > 0 then
+            unitFrame.nameLabel:SetText(stripped)
+        end
+    end
+end
+
 local function IsDecoratableGroupFrame(unitFrame)
     return unitFrame ~= nil
         and unitFrame.style == "ZO_GroupUnitFrame"
@@ -208,6 +224,9 @@ local function GetDefaultNameConstraints(unitFrame)
 end
 
 function AIUF.DecorateGroupFrameName(unitFrame)
+    if AIUF.SV and AIUF.SV.hideTargetMarker then
+        StripTargetMarker(unitFrame)
+    end
     if not IsDecoratableGroupFrame(unitFrame) then return end
 
     local nameLabel = unitFrame.nameLabel
@@ -622,6 +641,19 @@ function AIUF.InitializeAddonMenu()
 		getFunc = function() return AIUF.SV.hideDifficultyIcon end,
 		setFunc = function(newValue)
             AIUF.SV.hideDifficultyIcon = newValue
+            AIUF.RefreshGroupFrameNames()
+        end,
+	})
+
+    -- Hide the target marker in front of group members' names
+    table.insert(optionsData, {
+		type = "checkbox",
+		name = GetString(AIUF_OPTIONS_HIDE_TARGET_MARKER),
+		tooltip = GetString(AIUF_OPTIONS_HIDE_TARGET_MARKER_TT),
+        default = AIUF.defaults.hideTargetMarker,
+		getFunc = function() return AIUF.SV.hideTargetMarker end,
+		setFunc = function(newValue)
+            AIUF.SV.hideTargetMarker = newValue
             AIUF.RefreshGroupFrameNames()
         end,
 	})

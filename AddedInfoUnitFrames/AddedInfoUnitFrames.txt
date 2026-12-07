@@ -5,7 +5,7 @@
 ## Title: Added Info - Unit Frames
 ## Description: Role colors, a 12-player grid sorted by role, class icon and CP for the game's own group frames
 ## Author: MrPikPik, Schrodi
-## Version: 1.4.0
+## Version: 1.5.0
 ## APIVersion: 101051
 ## DependsOn: LibAddonMenu-2.0>=31
 ## SavedVariables: AIUFSavedVariables

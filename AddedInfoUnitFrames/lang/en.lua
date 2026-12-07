@@ -62,3 +62,5 @@ ZO_CreateStringId("AIUF_OPTIONS_CLASS_CP_TT", "Shows the class icon and champion
 -- Overland difficulty icon
 ZO_CreateStringId("AIUF_OPTIONS_HIDE_DIFFICULTY", "Hide Overland Difficulty Icon")
 ZO_CreateStringId("AIUF_OPTIONS_HIDE_DIFFICULTY_TT", "Hides the overland difficulty icon the game adds after the name of group members who use a non-default difficulty.")
+ZO_CreateStringId("AIUF_OPTIONS_HIDE_TARGET_MARKER", "Hide Target Markers")
+ZO_CreateStringId("AIUF_OPTIONS_HIDE_TARGET_MARKER_TT", "Hides the target marker the game shows in front of a marked group member's name in the group frames.")
