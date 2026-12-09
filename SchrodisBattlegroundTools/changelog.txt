@@ -1,3 +1,21 @@
+Version 2.3.0
+-------------
+- Scoreboard: damage, healing and damage taken can be shown three ways (setting, after a
+  reload): separate columns (as in 2.2.0, default), legacy (all three stacked in a smaller font
+  next to the medal score, where damage and healing were before 2.2.0, narrower window; also
+  staggered: damage above healing and damage taken right of them) or off (the game's own
+  columns).
+- Scoreboard, separate columns: the medal score column is narrower, so K is closer to the score
+  (and the window 50 narrower).
+- Scoreboard: "Show damage taken" option (on by default, after a reload). Off: only damage and
+  healing; in the separate-columns layout the third column goes back to the game (flags).
+- With Better Scoreboard or Miracle's Better Scoreboard enabled, the scoreboard is left to it:
+  no scoreboard changes, the scoreboard settings are greyed out with a note, and the queue panel
+  says so. Queuing and the other features work as usual.
+- Hovering the damage, healing and damage taken icons in the scoreboard header shows their
+  names (didn't work in 2.2.0).
+- Settings: the scoreboard options are together in their own section.
+
 Version 2.2.0
 -------------
 - New option (on by default): the bank's Withdraw / Deposit Currency window opens on Tel Var
